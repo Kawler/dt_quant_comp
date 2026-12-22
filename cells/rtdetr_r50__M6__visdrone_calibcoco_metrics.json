@@ -1,0 +1,87 @@
+{
+ "metrics": {
+  "mAP": 0.09590246105928224,
+  "AP50": 0.17168180667884742,
+  "AP75": 0.09353047116166804,
+  "AP_s": 0.035087251577139926,
+  "AP_m": 0.15728404015050662,
+  "AP_l": 0.40075380435714825
+ },
+ "method": "M6",
+ "label": "W8A8 (активации per-tensor percentile)",
+ "model": "rtdetr_r50",
+ "family": "DETR",
+ "dataset": "visdrone",
+ "calib_domain": "coco",
+ "limit": 0,
+ "scope": "all",
+ "params_M": 42.891,
+ "S_bytes": 43256496,
+ "S_MB": 41.25,
+ "S_fp32_MB": 163.62,
+ "bits": 8,
+ "act_bits": 8,
+ "n_act": 194,
+ "n_scales": 63500,
+ "alphas": null,
+ "sec": 125.3,
+ "stack": {
+  "torch": "2.16.0a0+rocm10.3.0a20261031",
+  "hip": "7.18.26434",
+  "cuda_visible": null,
+  "device_count": 2,
+  "sdp_math_only": true,
+  "device": "cuda:1",
+  "name": "AMD Radeon VII",
+  "gcn": null,
+  "vram_gb": 15.98,
+  "sm_count": 60
+ },
+ "AP_cat": {
+  "pedestrian": 0.04535396502972545,
+  "bicycle": 0.01742589020615673,
+  "car": 0.1836148172715635,
+  "truck": 0.055670889596948395,
+  "bus": 0.1134929886525993,
+  "motor": 0.024613126221525235
+ },
+ "rescore": {
+  "date": "2026-11-02",
+  "reason": "COCO2VIS: motorcycle→8, bus→9, van исключён",
+  "gt": "visdrone_testdev.json",
+  "classes": [
+   1,
+   3,
+   4,
+   6,
+   8,
+   9
+  ],
+  "mAP_prev": 0.06940124287322529,
+  "AP_s_prev": 0.030949866538311402,
+  "inference_reused": true,
+  "note": "пересчёт из сохранённых dets, инференс не повторялся"
+ },
+ "maxDets": [
+  1,
+  100,
+  500
+ ],
+ "rescore2": {
+  "date": "2026-12-20",
+  "reason": "COCO2VIS: motorcycle→10 (motor, 5845) вместо 8 (awning-tricycle, 599); maxDets=[1,100,500]",
+  "gt": "visdrone_testdev.json",
+  "classes": [
+   1,
+   3,
+   4,
+   6,
+   9,
+   10
+  ],
+  "mAP_prev": 0.09065583484448211,
+  "AP_s_prev": 0.031153817725855664,
+  "inference_reused": true,
+  "note": "пересчёт из сохранённых dets, инференс не повторялся"
+ }
+}

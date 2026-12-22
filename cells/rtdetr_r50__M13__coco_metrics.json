@@ -1,0 +1,47 @@
+{
+ "metrics": {
+  "mAP": 2.524485259742936e-05,
+  "AP50": 7.488786661993897e-05,
+  "AP75": 1.1719589901801056e-05,
+  "AP_s": 0.0,
+  "AP_m": 1.2376237623762374e-05,
+  "AP_l": 4.040839369749779e-05
+ },
+ "method": "M13",
+ "label": "Pruning 30% (l1, тело) + W8 per-channel",
+ "model": "rtdetr_r50",
+ "family": "DETR",
+ "dataset": "coco",
+ "calib_domain": "coco",
+ "limit": 0,
+ "scope": "body",
+ "params_M": 42.891,
+ "S_bytes": 35041349,
+ "S_MB": 33.42,
+ "S_fp32_MB": 163.62,
+ "bits": 8,
+ "act_bits": 32,
+ "n_act": 0,
+ "n_scales": 52288,
+ "prune": {
+  "ratio_target": 0.3,
+  "ratio_actual": 0.1913,
+  "n_filters": 11212,
+  "n_params_zeroed": 8191947,
+  "finetune_steps": 0,
+  "finetune_sec": 0.0
+ },
+ "sec": 228.1,
+ "stack": {
+  "torch": "2.16.0a0+rocm10.3.0a20261031",
+  "hip": "7.18.26434",
+  "cuda_visible": null,
+  "device_count": 2,
+  "sdp_math_only": true,
+  "device": "cuda:1",
+  "name": "AMD Radeon VII",
+  "gcn": null,
+  "vram_gb": 15.98,
+  "sm_count": 60
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "metrics": {
+  "mAP": 0.06720569764079237,
+  "AP50": 0.11975420812125788,
+  "AP75": 0.06529205915055089,
+  "AP_s": 0.027268762445120956,
+  "AP_m": 0.11835300162331694,
+  "AP_l": 0.3020033340009084
+ },
+ "method": "M6",
+ "label": "W8A8 (активации per-tensor percentile)",
+ "model": "dfine_s",
+ "family": "DETR",
+ "dataset": "visdrone",
+ "calib_domain": "visdrone",
+ "limit": 0,
+ "scope": "all",
+ "params_M": 10.31,
+ "S_bytes": 10547402,
+ "S_MB": 10.06,
+ "S_fp32_MB": 39.33,
+ "bits": 8,
+ "act_bits": 8,
+ "n_act": 154,
+ "n_scales": 30191,
+ "alphas": null,
+ "sec": 85.7,
+ "stack": {
+  "torch": "2.16.0a0+rocm10.3.0a20261031",
+  "hip": "7.18.26434",
+  "cuda_visible": null,
+  "device_count": 2,
+  "sdp_math_only": true,
+  "device": "cuda:1",
+  "name": "AMD Radeon VII",
+  "gcn": null,
+  "vram_gb": 15.98,
+  "sm_count": 60
+ }
+}

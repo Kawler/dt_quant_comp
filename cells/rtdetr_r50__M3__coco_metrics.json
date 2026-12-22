@@ -1,0 +1,40 @@
+{
+ "metrics": {
+  "mAP": 0.5295258490133261,
+  "AP50": 0.7114296412635484,
+  "AP75": 0.5743669144520948,
+  "AP_s": 0.34725944128664205,
+  "AP_m": 0.5766184090862816,
+  "AP_l": 0.6987759851100297
+ },
+ "method": "M3",
+ "label": "W8A32 MSE per-channel",
+ "model": "rtdetr_r50",
+ "family": "DETR",
+ "dataset": "coco",
+ "calib_domain": "coco",
+ "limit": 0,
+ "scope": "all",
+ "params_M": 42.891,
+ "S_bytes": 43255720,
+ "S_MB": 41.25,
+ "S_fp32_MB": 163.62,
+ "bits": 8,
+ "act_bits": 32,
+ "n_act": 0,
+ "n_scales": 63500,
+ "alphas": null,
+ "sec": 236.6,
+ "stack": {
+  "torch": "2.16.0a0+rocm10.3.0a20261031",
+  "hip": "7.18.26434",
+  "cuda_visible": null,
+  "device_count": 2,
+  "sdp_math_only": true,
+  "device": "cuda:1",
+  "name": "AMD Radeon VII",
+  "gcn": null,
+  "vram_gb": 15.98,
+  "sm_count": 60
+ }
+}

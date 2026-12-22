@@ -1,0 +1,40 @@
+{
+ "metrics": {
+  "mAP": 0.38406788074671205,
+  "AP50": 0.5419200188361302,
+  "AP75": 0.4162152534338931,
+  "AP_s": 0.19198974303429334,
+  "AP_m": 0.419692786769477,
+  "AP_l": 0.5592770293786686
+ },
+ "method": "M1",
+ "label": "W8A32 MinMax per-channel",
+ "model": "yolo11n",
+ "family": "CNN",
+ "dataset": "coco",
+ "calib_domain": "coco",
+ "limit": 0,
+ "scope": "head",
+ "params_M": 2.616,
+ "S_bytes": 9084834,
+ "S_MB": 8.66,
+ "S_fp32_MB": 9.98,
+ "bits": 8,
+ "act_bits": 32,
+ "n_act": 0,
+ "n_scales": 1985,
+ "alphas": null,
+ "sec": 275.4,
+ "stack": {
+  "torch": "2.16.0a0+rocm10.3.0a20261031",
+  "hip": "7.18.26434",
+  "cuda_visible": null,
+  "device_count": 2,
+  "sdp_math_only": true,
+  "device": "cuda:1",
+  "name": "AMD Radeon VII",
+  "gcn": null,
+  "vram_gb": 15.98,
+  "sm_count": 60
+ }
+}

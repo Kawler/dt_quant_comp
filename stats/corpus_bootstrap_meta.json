@@ -1,0 +1,9 @@
+{
+  "B": 2000,
+  "seed": 7,
+  "pairs": 98,
+  "device": "AMD Radeon VII",
+  "cpu_accumulation": "NumPy/C COCOeval accumulate; pycocotools has no ROCm path",
+  "p_boot": "finite-sample paired sign bootstrap; minimum nonzero p=2/(B+1)",
+  "corrections": "Holm and BH-FDR across selected pairs"
+}
